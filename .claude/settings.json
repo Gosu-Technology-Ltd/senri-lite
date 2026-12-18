@@ -1,0 +1,47 @@
+{
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "mcp__senri-gate__status",
+      "mcp__senri-gate__get_record",
+      "mcp__senri-gate__memory_search",
+      "mcp__senri-practice__practice_list_alerts",
+      "mcp__senri-practice__practice_search_logs"
+    ],
+    "deny": [
+      "WebFetch",
+      "WebSearch",
+      "Agent(general-purpose)",
+      "Agent(Explore)",
+      "Agent(Plan)",
+      "Agent(statusline-setup)",
+      "Edit(/data/**)",
+      "Edit(/memory/**)",
+      "Edit(/config/**)",
+      "Edit(/.claude/**)",
+      "Edit(/.mcp.json)",
+      "Edit(/gate/**)",
+      "Edit(/practice/**)",
+      "Edit(/bin/**)",
+      "Edit(/evals/**)",
+      "Edit(/CLAUDE.md)",
+      "Edit(/AGENTS.md)",
+      "Edit(/.gitignore)",
+      "Edit(/README.md)",
+      "Edit(/CHANGELOG.md)",
+      "Edit(/LICENSE)",
+      "Edit(/NOTICE)",
+      "Edit(/.github/**)",
+      "Edit(/tests/**)",
+      "Edit(/docs/**)",
+      "Edit(/connectors/**)",
+      "Edit(/.git/**)",
+      "Edit(~/.config/senri-lite/**)",
+      "Read(/memory/**)",
+      "Read(/data/**)",
+      "Grep(/data/**)",
+      "Read(/practice/answer-key.json)",
+      "Read(~/.config/senri-lite/**)"
+    ]
+  }
+}

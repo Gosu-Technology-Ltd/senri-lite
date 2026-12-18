@@ -1,0 +1,9 @@
+{
+  "_note": "untested example",
+  "mcpServers": {
+    "edr-read": {
+      "command": "/path/to/your-edr-read-mcp-server",
+      "args": ["--config", "/path/to/your-edr-read.conf"]
+    }
+  }
+}

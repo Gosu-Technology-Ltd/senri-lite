@@ -1,0 +1,10 @@
+/data/
+__pycache__/
+*.pyc
+.DS_Store
+/transcripts/
+/.superpowers/
+memory/*.md
+.claude/settings.local.json
+.env
+.env.*

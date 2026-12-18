@@ -1,0 +1,9 @@
+{
+  "_note": "untested example",
+  "mcpServers": {
+    "cloud-audit": {
+      "command": "/path/to/your-cloud-audit-mcp-server",
+      "args": ["--config", "/path/to/your-cloud-audit.conf"]
+    }
+  }
+}

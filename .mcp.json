@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "senri-gate": {"command": "python3", "args": ["-I", "gate/server.py"]},
+    "senri-practice": {"command": "python3", "args": ["-I", "practice/server.py"]}
+  }
+}

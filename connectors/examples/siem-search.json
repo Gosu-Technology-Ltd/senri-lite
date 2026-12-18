@@ -1,0 +1,9 @@
+{
+  "_note": "untested example",
+  "mcpServers": {
+    "siem-search": {
+      "command": "/path/to/your-siem-search-mcp-server",
+      "args": ["--config", "/path/to/your-siem-search.conf"]
+    }
+  }
+}

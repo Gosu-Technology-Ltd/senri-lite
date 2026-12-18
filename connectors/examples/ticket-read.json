@@ -1,0 +1,9 @@
+{
+  "_note": "untested example",
+  "mcpServers": {
+    "ticket-read": {
+      "command": "/path/to/your-ticket-read-mcp-server",
+      "args": ["--config", "/path/to/your-ticket-read.conf"]
+    }
+  }
+}
